@@ -1,0 +1,6 @@
+# Arquivos Python
+__pycache__/
+*.pyc
+
+# CSV gerados
+clientes_filtrados.csv
